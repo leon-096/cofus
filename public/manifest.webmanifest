@@ -1,0 +1,23 @@
+{
+  "name": "Cofus — focus dashboard",
+  "short_name": "Cofus",
+  "description": "A calm focus dashboard: pomodoro timer, tasks, soundscapes, stats and themes. Everything local, everything free.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05130b",
+  "theme_color": "#0e2b18",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
