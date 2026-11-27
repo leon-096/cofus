@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+
+# sandbox / local artifacts
+/download/
+/upload/
+dev.log
+*.log
+tsconfig.tsbuildinfo
+Caddyfile
+prisma/
+db/
+tests/
+examples/
+mini-services/
+agent-ctx/
+
+# environment variables (never commit)
+.env
+.env.*
+!.env.example
+
+# misc
+.DS_Store
+*.pem
+
+# lockfiles (regenerable: bun install / npm install)
+bun.lock
+package-lock.json
