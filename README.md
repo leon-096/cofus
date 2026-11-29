@@ -1,20 +1,25 @@
 # cofus
 
 A calm, local-first focus dashboard. Pomodoro-grade timer suite, unlimited tasks, live-synthesized
-soundscapes, music embeds, deep stats, 24 themes and daily quotes — everything free, everything on
+soundscapes, music embeds, deep stats, 28 themes and daily quotes — everything free, everything on
 your device.
 
 ## Features
 
 - **3 dashboard modes** — Home (clock + greeting), Focus (timer), Ambient (distraction-free mini widget)
-- **5 timer modes** — Pomodoro (25/5/10), Countdown, Stopwatch, Animedoro (40/10), 52/17
+- **6 timer modes** — Pomodoro (25/5/10), Countdown, Stopwatch, Animedoro (40/10), 52/17, Ultradian (90/20)
+- **28 themes, 8 with photographic scenes** — bundled nature photos (forest, countryside morning & night,
+  reef, safari sunset, lake path, fall park) rendered sharp and dimmed — no blur, never harsh, on phone
+  and laptop alike
 - **6 timer styles** — digits, flip clock, progress bar, gauge, dot-matrix, pie
 - **22 soundscapes** — synthesized live with Web Audio (rain, ocean, cafe, fireplace, binaural beats...)
   - zero audio files, works offline forever
-- **Music** — paste Spotify / YouTube / SoundCloud links, plus YouTube video backgrounds
+- **Music** — paste Spotify / YouTube / SoundCloud links, plus YouTube video backgrounds;
+  tracks keep playing when panels close or the timer starts, with a floating now-playing pill
+  (pause / stop) at the app root
 - **Tasks** — unlimited slots, subtasks, drag-reorder, optional task-timer link
 - **Stats** — IndexedDB history, Today → All Time tabs, streaks, goal-based focus score, charts
-- **24 handcrafted themes** — gradients, scenic, nature, urban, interior, animated (CSS only)
+- **28 handcrafted themes** — gradients, scenic, nature, urban, interior, animated (CSS + bundled photos)
 - **Daily quotes** — 60 original quotes in 4 categories, midnight rotation
 - **Extras** — notepad (multi-note), clear mode, wake lock, theme randomizer, Picture-in-Picture timer,
   browser notifications, keyboard shortcuts (`?` shows the cheat sheet)
@@ -30,10 +35,10 @@ every Sunday; export/import anytime in Settings → Data & About.
 
 ## Verified end-to-end
 
-Every feature is exercised in a real browser (Chromium, automated E2E): onboarding, all 5 timer
+Every feature is exercised in a real browser (Chromium, automated E2E): onboarding, all 6 timer
 modes incl. start/pause/resume/reset/skip/end and mid-run persistence, the full completion pipeline
 (confetti, toast, tally, streak, auto-start break, task-link prompt), all 6 timer styles, all 22
-soundscapes layered simultaneously, all 24 themes, per-mode themes, image & video backgrounds,
+soundscapes layered simultaneously, all 28 themes, per-mode themes, image & video backgrounds,
 tasks (add/edit/complete/reorder/duplicate/subtasks/drag), notes, export/import/factory wipe,
 stats charts, every keyboard shortcut, and reload persistence — zero console errors, clean
 TypeScript, clean ESLint.
@@ -46,10 +51,16 @@ canvas-confetti · dnd-kit. Fonts are self-hosted via `next/font` — no runtime
 ## Run it
 
 ```bash
-bun install        # or: npm install / pnpm install
-bun run dev        # development server on :3000
-bun run lint       # eslint
+bun install            # or: npm install / pnpm install
+bun run dev            # development server on :3000
+bun run fetch-scenes   # one-time: download the 8 photographic theme scenes
+bun run lint           # eslint
 ```
+
+The scene photos live in `public/scenes/` and are downloaded once by
+`fetch-scenes` (free stock photos, CC0 / CC-BY / CC-BY-SA, credits inside
+`scripts/fetch-scenes.mjs`). Without them every scenic theme still works —
+it just shows its hand-crafted gradient layer.
 
 ## Keyboard shortcuts
 
