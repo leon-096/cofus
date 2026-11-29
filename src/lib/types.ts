@@ -1,4 +1,4 @@
-// ─── Cofus · shared types ──────────────────────────────────────────────
+// ─── Cofus · shared types ───────────────────────────────────────────────────
 
 export type DashboardMode = "home" | "focus" | "ambient";
 
