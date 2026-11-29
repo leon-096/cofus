@@ -1,8 +1,8 @@
-// ─── Cofus · shared types ────────────────────────────────────────────────────
+// ─── Cofus · shared types ──────────────────────────────────────────────────────────────
 
 export type DashboardMode = "home" | "focus" | "ambient";
 
-export type TimerMode = "pomodoro" | "countdown" | "stopwatch" | "animedoro" | "52-17";
+export type TimerMode = "pomodoro" | "countdown" | "stopwatch" | "animedoro" | "52-17" | "ultradian";
 
 export type SegmentKind = "focus" | "shortBreak" | "longBreak";
 
@@ -92,6 +92,8 @@ export interface ThemeDef {
   background: string;
   /** accent color for controls/highlights */
   accent: string;
+  /** optional bundled photographic scene shown behind the UI (dimmed, unblurred) */
+  scene?: string;
   /** rgba tint for glassy panels */
   panel: string;
   /** panel border color */
@@ -131,6 +133,8 @@ export interface TimerSettings {
   animedoroBreak: number;
   focus52: number;
   break17: number;
+  focus90: number;
+  break20: number;
   /** focus rounds before a long break */
   roundCount: number;
   autoStartBreaks: boolean;
