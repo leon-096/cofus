@@ -33,6 +33,7 @@ const orbitron = Orbitron({
 
 const dmsans = DM_Sans({
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
   variable: "--font-dmsans",
 });
 

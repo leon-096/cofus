@@ -62,6 +62,7 @@ export function useKeyboardShortcuts(): void {
           break;
         case "Escape":
           if (ui.cheatSheetOpen) ui.setCheatSheetOpen(false);
+          else if (ui.panel) ui.setPanel(null);
           break;
       }
     };
